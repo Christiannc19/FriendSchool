@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Matemáticas con Christian</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f8f9fa;
+      color: #333;
+    }
+    header {
+      background: #2c3e50;
+      color: white;
+      padding: 25px;
+      text-align: center;
+    }
+    nav {
+      background: #34495e;
+      padding: 12px;
+      text-align: center;
+    }
+    nav a {
+      color: white;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    nav a:hover {
+      text-decoration: underline;
+    }
+    section {
+      padding: 30px;
+      max-width: 900px;
+      margin: auto;
+    }
+    h2 {
+      color: #2c3e50;
+    }
+    .ejemplo {
+      background: white;
+      padding: 20px;
+      border-radius: 10px;
+      margin-bottom: 25px;
+      box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+    }
+    .boton {
+      display: inline-block;
+      padding: 8px 15px;
+      margin-top: 10px;
+      background: #2980b9;
+      color: white;
+      border-radius: 5px;
+      cursor: pointer;
+      text-decoration: none;
+      transition: 0.3s;
+    }
+    .boton:hover {
+      background: #3498db;
+    }
+    .solucion {
+      display: none;
+      margin-top: 10px;
+      padding: 15px;
+      background: #ecf0f1;
+      border-left: 4px solid #2980b9;
+      border-radius: 5px;
+    }
+    footer {
+      text-align: center;
+      background: #2c3e50;
+      color: white;
+      padding: 20px;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>📘 Matemáticas con Christian</h1>
+    <p>Aprende álgebra, geometría y cálculo paso a paso</p>
+  </header>
+
+  <nav>
+    <a href="#algebra">Álgebra</a>
+    <a href="#geometria">Geometría</a>
+    <a href="#calculo">Cálculo</a>
+  </nav>
+
+  <section id="algebra">
+    <h2>Álgebra</h2>
+    <div class="ejemplo">
+      <h3>Ecuación lineal</h3>
+      <p>Ejemplo: Resolver <b>2x + 3 = 11</b></p>
+      <a class="boton" onclick="mostrar('sol1')">Ver solución</a>
+      <div id="sol1" class="solucion">
+        <p>2x + 3 = 11 → 2x = 8 → <b>x = 4</b></p>
+      </div>
+    </div>
+  </section>
+
+  <section id="geometria">
+    <h2>Geometría</h2>
+    <div class="ejemplo">
+      <h3>Área de un círculo</h3>
+      <p>Fórmula: A = πr²</p>
+      <p>Ejemplo: Si r = 5, calcular A.</p>
+      <a class="boton" onclick="mostrar('sol2')">Ver solución</a>
+      <div id="sol2" class="solucion">
+        <p>A = π(5²) = 78.54</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="calculo">
+    <h2>Cálculo</h2>
+    <div class="ejemplo">
+      <h3>Derivada de una función</h3>
+      <p>Ejemplo: f(x) = x²</p>
+      <a class="boton" onclick="mostrar('sol3')">Ver solución</a>
+      <div id="sol3" class="solucion">
+        <p>f'(x) = 2x</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 Matemáticas con Christian | Creado con ❤️ en GitHub Pages</p>
+  </footer>
+
+  <script>
+    function mostrar(id) {
+      var x = document.getElementById(id);
+      if (x.style.display === "none" || x.style.display === "") {
+        x.style.display = "block";
+      } else {
+        x.style.display = "none";
+      }
+    }
+  </script>
+
+</body>
+</html>
